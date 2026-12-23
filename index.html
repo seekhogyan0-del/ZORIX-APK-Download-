@@ -7,7 +7,6 @@
 <meta name="theme-color" content="#09000f">
 
 <title>ZORIX ESPORTS | Official APK Download</title>
-
 <meta name="description" content="Download ZORIX ESPORTS official Android application. Join our gaming community.">
 
 <style>
@@ -17,9 +16,7 @@
  box-sizing:border-box;
 }
 
-html{
- scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth;}
 
 body{
  background:#08000e;
@@ -69,9 +66,7 @@ nav a{
  transition:.3s;
 }
 
-nav a:hover{
- color:#d000ff;
-}
+nav a:hover{color:#d000ff;}
 
 .hero{
  min-height:570px;
@@ -81,13 +76,16 @@ nav a:hover{
  align-items:center;
  text-align:center;
  padding:50px 15px;
- background:
- radial-gradient(ellipse at center,
- #58009c 0%,#200033 45%,#08000e 85%);
+ background:radial-gradient(
+ ellipse at center,
+ #58009c 0%,#200033 45%,#08000e 85%
+ );
 }
 
 .logo{
  width:min(250px,70vw);
+ max-height:250px;
+ object-fit:contain;
  border-radius:25px;
  box-shadow:0 0 40px #b000ff;
  margin-bottom:25px;
@@ -95,8 +93,8 @@ nav a:hover{
 }
 
 @keyframes glow{
- from{box-shadow:0 0 15px #8c00ff}
- to{box-shadow:0 0 45px #e000ff}
+ from{box-shadow:0 0 15px #8c00ff;}
+ to{box-shadow:0 0 45px #e000ff;}
 }
 
 h1{
@@ -263,10 +261,10 @@ section{
  transform:translateY(-4px);
 }
 
-.telegram{color:#36a9e8}
-.instagram{color:#ff70b7}
-.youtube{color:#ff4444}
-.whatsapp{color:#30df79}
+.telegram{color:#36a9e8;}
+.instagram{color:#ff70b7;}
+.youtube{color:#ff4444;}
+.whatsapp{color:#30df79;}
 
 .notice{
  font-size:12px;
@@ -288,12 +286,9 @@ footer a{
  text-decoration:none;
 }
 
-footer p{
- margin-top:12px;
-}
+footer p{margin-top:12px;}
 
 @media(max-width:650px){
-
  header{
   padding:12px 4%;
   flex-wrap:wrap;
@@ -307,13 +302,9 @@ footer p{
   flex-wrap:wrap;
  }
 
- nav a{
-  font-size:12px;
- }
+ nav a{font-size:12px;}
 
- section{
-  padding:50px 5%;
- }
+ section{padding:50px 5%;}
 
  .social-grid{
   grid-template-columns:1fr 1fr;
@@ -325,9 +316,8 @@ footer p{
 <body>
 
 <header>
-
  <div class="brand">
-  <img src="logo.png" alt="ZORIX Logo">
+  <img src="./logopng.png" alt="ZORIX Logo">
   <span>ZORIX ESPORTS</span>
  </div>
 
@@ -337,16 +327,15 @@ footer p{
   <a href="#video">Video</a>
   <a href="#social">Social</a>
  </nav>
-
 </header>
 
 <main>
 
-<!-- HERO SECTION -->
-
 <section class="hero" id="home">
 
- <img class="logo" src="logo.png" alt="ZORIX ESPORTS">
+ <img class="logo"
+ src="./logopng.png"
+ alt="ZORIX ESPORTS">
 
  <h1>ZORIX ESPORTS</h1>
 
@@ -364,15 +353,15 @@ footer p{
 
 </section>
 
-<!-- DOWNLOAD SECTION -->
-
 <section id="download">
 
  <h2 class="section-title">DOWNLOAD OUR APP</h2>
 
  <div class="card">
 
-  <img class="app-logo" src="logo.png" alt="App Logo">
+  <img class="app-logo"
+  src="./logopng.png"
+  alt="App Logo">
 
   <h3 class="app-name">ZORIX ESPORTS</h3>
 
@@ -426,8 +415,6 @@ footer p{
 
 </section>
 
-<!-- VIDEO SECTION -->
-
 <section id="video">
 
  <h2 class="section-title">ZORIX ESPORTS VIDEO</h2>
@@ -451,8 +438,6 @@ footer p{
  </div>
 
 </section>
-
-<!-- SOCIAL SECTION -->
 
 <section id="social">
 
@@ -487,8 +472,6 @@ footer p{
  </div>
 
 </section>
-
-<!-- ABOUT SECTION -->
 
 <section id="about">
 
@@ -595,10 +578,7 @@ async function loadDownloadCount(){
 
 }
 
-// Initial load
 loadDownloadCount();
-
-// Automatic refresh every 60 seconds
 setInterval(loadDownloadCount,60000);
 
 </script>
